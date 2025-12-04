@@ -4,7 +4,7 @@ A modern, responsive course management and learning platform built with React, T
 
 ## 🔗 Live Demo
 
-**[View Live Application](#)** ← *Add your deployment link here*
+**[View Live Application](#)** ← *https://react-assign-ten.vercel.app/*
 
 ---
 
